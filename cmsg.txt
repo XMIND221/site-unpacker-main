@@ -1,1 +1,0 @@
-Welma Global storefront from site-unpacker zip: Vite SPA, Vercel rewrites, SEO URLs site-unpacker-main.vercel.app, favicon PNG only.
