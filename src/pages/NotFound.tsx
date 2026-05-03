@@ -7,7 +7,7 @@ const NotFound = () => {
 
   useEffect(() => {
     console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-    applyNoIndexPage("Page introuvable — Welma Global");
+    applyNoIndexPage("Page introuvable — Welma Électronique");
   }, [location.pathname]);
 
   return (

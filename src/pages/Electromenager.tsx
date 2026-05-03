@@ -7,7 +7,7 @@ const Electromenager = () => (
     tagline="Réfrigérateurs, téléviseurs, climatiseurs et équipements de qualité."
     category="electromenager"
     heroImage={hero}
-    metaTitle="Électroménager — WELMA GLOBAL Dakar"
+    metaTitle="Électroménager — WELMA ELECTRONIQUE Dakar"
     metaDescription="Réfrigérateurs, congélateurs, téléviseurs, climatiseurs et plus, livrés à Dakar."
     canonicalPath="/electromenager"
   />

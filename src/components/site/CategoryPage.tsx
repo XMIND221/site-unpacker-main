@@ -57,7 +57,7 @@ const CategoryPage = ({
           <div className="absolute inset-0">
             <img
               src={heroImage}
-              alt={`Catalogue ${title} — Welma Global, WELMA Electronic Dakar`}
+              alt={`Catalogue ${title} — Welma Électronique, WELMA Electronic Dakar`}
               className="h-full w-full object-cover"
               loading="eager"
               decoding="async"

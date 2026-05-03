@@ -5,7 +5,7 @@ const SiteFooter = () => (
   <footer className="mt-24 border-t border-border bg-secondary/40">
     <div className="mx-auto grid max-w-6xl gap-8 px-4 py-12 md:grid-cols-3">
       <div>
-        <h3 className="text-lg font-bold text-primary">WELMA GLOBAL</h3>
+        <h3 className="text-lg font-bold text-primary">WELMA ELECTRONIQUE</h3>
         <p className="mt-2 text-sm text-muted-foreground">
           Votre partenaire en électroménager, mobilier et accessoires mobiles à Dakar.
         </p>
@@ -37,7 +37,7 @@ const SiteFooter = () => (
       </div>
     </div>
     <div className="border-t border-border py-4 text-center text-xs text-muted-foreground">
-      © {new Date().getFullYear()} WELMA GLOBAL. Tous droits réservés.
+      © {new Date().getFullYear()} WELMA ELECTRONIQUE. Tous droits réservés.
     </div>
   </footer>
 );

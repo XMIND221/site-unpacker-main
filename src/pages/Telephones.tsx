@@ -8,7 +8,7 @@ const Telephones = () => (
     tagline="Smartphones, écouteurs et accessoires sélectionnés pour vous."
     category="telephones"
     heroImage={hero}
-    metaTitle="Téléphones & Accessoires — WELMA GLOBAL Dakar"
+    metaTitle="Téléphones & Accessoires — WELMA ELECTRONIQUE Dakar"
     metaDescription="Smartphones, écouteurs et accessoires mobiles à Dakar. Commandez sur WhatsApp."
     canonicalPath="/telephones"
     beforeGrid={<PhonesHeroCarousel />}

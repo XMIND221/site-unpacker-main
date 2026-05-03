@@ -20,9 +20,9 @@ const featured = [
 const Index = () => {
   useEffect(() => {
     applyPageSeo({
-      title: "Welma Global — WELMA Electronic | Électroménager, mobilier & téléphones, Dakar",
+      title: "Welma Électronique — WELMA Electronic | Électroménager, mobilier & téléphones, Dakar",
       description:
-        "Welma Global, WELMA Electronic à Ouest Foire, Dakar : électroménager, mobilier, smartphones et accessoires. Commandez par WhatsApp, livraison à Dakar.",
+        "Welma Électronique, WELMA Electronic à Ouest Foire, Dakar : électroménager, mobilier, smartphones et accessoires. Commandez par WhatsApp, livraison à Dakar.",
       path: "/",
     });
   }, []);
@@ -51,7 +51,7 @@ const Index = () => {
                 Votre maison équipée, simplement
               </h1>
               <p className="mt-3 text-2xl font-bold tracking-tight sm:text-3xl md:text-4xl">
-                <span className="bg-clip-text text-transparent gradient-primary">WELMA GLOBAL</span>
+                <span className="bg-clip-text text-transparent gradient-primary">WELMA ELECTRONIQUE</span>
                 <span className="mx-2 text-muted-foreground/40">·</span>
                 <span className="text-lg font-semibold text-foreground sm:text-xl md:text-2xl">WELMA Electronic</span>
               </p>
@@ -71,7 +71,7 @@ const Index = () => {
                   href={whatsappContactUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="Contacter WELMA GLOBAL sur WhatsApp"
+                  aria-label="Contacter WELMA ELECTRONIQUE sur WhatsApp"
                   className="inline-flex items-center gap-2 rounded-2xl bg-whatsapp px-5 py-3 text-sm font-semibold text-whatsapp-foreground shadow-soft transition-smooth hover:-translate-y-0.5 hover:opacity-95 sm:px-6 sm:py-3.5"
                 >
                   <span aria-hidden="true">💬</span> WhatsApp
@@ -151,7 +151,7 @@ const Index = () => {
 
         <section className="mx-auto max-w-6xl px-4 py-20">
           <div className="mb-12 text-center">
-            <p className="text-xs font-semibold uppercase tracking-widest text-primary">Pourquoi WELMA</p>
+            <p className="text-xs font-semibold uppercase tracking-widest text-primary">Pourquoi Welma Électronique</p>
             <h2 className="mt-2 text-3xl font-bold tracking-tight md:text-4xl">Une expérience d'achat simple</h2>
           </div>
           <div className="grid gap-6 md:grid-cols-3">

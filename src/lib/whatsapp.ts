@@ -6,6 +6,6 @@ export function whatsappOrderUrl(productName: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
 }
 
-export function whatsappContactUrl(message = "Bonjour WELMA GLOBAL, j'aimerais avoir plus d'informations.") {
+export function whatsappContactUrl(message = "Bonjour WELMA ELECTRONIQUE, j'aimerais avoir plus d'informations.") {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
